@@ -37,3 +37,5 @@ The Power BI dashboard presents employee attrition through KPI cards, charts, an
 
 ## Conclusion
 This project demonstrates how data analysis and visualization can help organizations understand employee attrition patterns and support data-driven HR decisions.
+
+https://github.com/priyankasah8586-eng/ibm-hr-analytics-employee-attrition
