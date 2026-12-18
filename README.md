@@ -25,11 +25,21 @@ This project analyzes employee data to understand the factors influencing employ
 ```text
 HR-Analytics/
 ├── dataset/
-├── sql/
+│   └── dataset.csv
 ├── visualizations/
+│   ├── attrition_chart.png
+│   ├── department_attrition.png
+│   ├── experience_attrition.png
+│   ├── gender_attrition.png
+│   ├── income_attrition.png
+│   ├── overtime_attrition.png
+│   └── satisfaction_attrition.png
+├── .gitignore
 ├── main.py
 ├── HR Analytics Dashboard.pbix
-└── HR Analytics Dashboard.pdf
+├── HR Analytics Dashboard.pdf
+├── IBM.png
+└── README.md
 ```
 
 ## Dashboard
