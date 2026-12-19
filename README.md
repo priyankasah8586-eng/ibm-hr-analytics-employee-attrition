@@ -41,6 +41,11 @@ HR-Analytics/
 ├── IBM.png
 └── README.md
 ```
+### SQL Analysis
+
+SQL queries were written and executed using Oracle APEX to analyze employee attrition based on department, job role, overtime, business travel, age group, job satisfaction, income, and years at the company.
+
+**SQL File:** [`analysis.sql`](sql/analysis.sql)
 
 ## Dashboard
 The Power BI dashboard presents employee attrition through KPI cards, charts, and interactive filtering.
